@@ -10,6 +10,7 @@
    ======================================== */
 :root {
     --comp-alljapan: #BC002D;
+    --comp-regata: #f3d679;
     --comp-apec: #029063;
     --comp-robolid: #0069ff;
     --comp-cybertech: #0b3154;
@@ -23,14 +24,41 @@
    CLASES DE COMPETICIONES
    Una clase por competicion para el calendario y la leyenda
    ======================================== */
-.comp-alljapan { background-color: var(--comp-alljapan); }
-.comp-apec { background-color: var(--comp-apec); }
-.comp-robolid { background-color: var(--comp-robolid); }
-.comp-cybertech { background-color: var(--comp-cybertech); }
-.comp-arena { background-color: var(--comp-arena); }
-.comp-portugal { background-color: var(--comp-portugal); }
-.comp-oshwdem { background-color: var(--comp-oshwdem); }
-.comp-robochallenge { background-color: var(--comp-robochallenge); }
+.comp-alljapan {
+    background-color: var(--comp-alljapan);
+}
+
+.comp-regata {
+    background-color: var(--comp-regata);
+}
+
+.comp-apec {
+    background-color: var(--comp-apec);
+}
+
+.comp-robolid {
+    background-color: var(--comp-robolid);
+}
+
+.comp-cybertech {
+    background-color: var(--comp-cybertech);
+}
+
+.comp-arena {
+    background-color: var(--comp-arena);
+}
+
+.comp-portugal {
+    background-color: var(--comp-portugal);
+}
+
+.comp-oshwdem {
+    background-color: var(--comp-oshwdem);
+}
+
+.comp-robochallenge {
+    background-color: var(--comp-robochallenge);
+}
 
 /* ========================================
    MEZCLA DE COMPETICIONES
@@ -349,6 +377,7 @@ a.legend-entry .legend-status .material-icons {
 .day-cell.competition {
     color: #fff;
     font-weight: 700;
+    text-shadow: 0px 0px 3px #343434;
 }
 
 .day-cell.comp-start {
